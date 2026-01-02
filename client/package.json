@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "bufferutil": "^4.0.7",
-    "next": "latest",
+    "next": "15.5.8",
     "react": "latest",
     "react-color": "^2.19.3",
     "react-dom": "latest",
